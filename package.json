@@ -1,0 +1,32 @@
+{
+  "name": "capcut-support-bot",
+  "version": "1.0.0",
+  "description": "CapCut使い方サポートチャットボット - 動画編集の基本知識や技術的アドバイスを提供",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "capcut",
+    "video-editing",
+    "chatbot",
+    "line-works",
+    "support-bot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2",
+    "openai": "^4.20.1",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
